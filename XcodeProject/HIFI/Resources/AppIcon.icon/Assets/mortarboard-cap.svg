@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Clean rounded skull dome -->
+  <path d="
+    M 396 270
+    L 396 326
+    C 396 368, 628 368, 628 326
+    L 628 270
+    Z"
+    fill="#7CB8FF"/>
+  <!-- Crisp minimal rounded diamond -->
+  <path d="
+    M 492 162
+    C 505 157, 519 157, 532 162
+    L 720 232
+    C 736 238, 736 256, 720 262
+    L 532 332
+    C 519 337, 505 337, 492 332
+    L 304 262
+    C 288 256, 288 238, 304 232
+    Z"
+    fill="#F8FAFC"/>
+</svg>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Graceful smooth tassel cord with rounded shoulder -->
+  <path d="M 512 247 C 430 244, 344 252, 342 292 L 342 362"
+    fill="none"
+    stroke="#FBBF24"
+    stroke-width="14"
+    stroke-linecap="round"/>
+  <!-- Center button dot -->
+  <circle cx="512" cy="247" r="13" fill="#FBBF24"/>
+  <!-- Minimal capsule tassel drop -->
+  <rect x="329" y="352" width="26" height="48" rx="13" fill="#FBBF24"/>
+</svg>
